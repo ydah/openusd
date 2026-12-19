@@ -4,7 +4,7 @@
     "build:pages": "tailwindcss -i docs/input.css -o docs/style.css --minify"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "^4.1.13",
+    "@tailwindcss/cli": "^4.3.5",
     "tailwindcss": "^4.1.13"
   }
 }
